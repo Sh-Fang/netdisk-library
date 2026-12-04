@@ -1,0 +1,31 @@
+{
+  "name": "netdisk-library",
+  "version": "0.2.0",
+  "description": "网盘资源库的搜索、转存与整理 skill",
+  "bin": {
+    "netdisk-library": "install.js"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sh-Fang/netdisk-library.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "install.js",
+    "SKILL.md",
+    "README.md",
+    "THIRD_PARTY.md",
+    "references/",
+    "scripts/*.js",
+    "scripts/*.py"
+  ],
+  "dependencies": {
+    "torrent-search-api": "^2.1.4"
+  },
+  "scripts": {
+    "check": "node --check install.js && node --check scripts/torrent_search.js"
+  }
+}

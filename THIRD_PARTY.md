@@ -5,6 +5,7 @@
 - `scripts/pansou_search.py`
 - `scripts/check_links.py`
 - `scripts/find_quark_cli.py`
+- `scripts/install_quark_skill.py`
 
 上游：https://github.com/TTNAN/quark-skill
 

@@ -7,10 +7,31 @@
 - 用夸克官方 `quarkclouddrive` skill 转存、回查
 - 按库内命名规则整理入库，无用文件移入 `影视库_待清理`
 
-## 安装
+## 一键安装
 
 ```bash
-cd scripts && npm install
+npx --yes github:Sh-Fang/netdisk-library
+```
+
+安装脚本会：
+
+1. 复制到已存在的 agent skills 目录（优先 `~/.claude/skills`）
+2. 安装 `scripts/` 下的 Node 依赖
+3. 检查夸克官方 skill，没有则询问是否从夸克官方地址安装
+
+常用选项：
+
+| 选项 | 作用 |
+|---|---|
+| `--dir <目录>` | 安装到指定目录 |
+| `--yes` | 不询问，自动安装夸克官方 skill |
+| `--no-quark` | 跳过夸克官方 skill |
+| `--force` | 目标已存在时强制覆盖 |
+
+## 手动安装
+
+```bash
+npm install
 ```
 
 Python 3.9+；夸克官方 skill 需已安装并登录。

@@ -7,7 +7,7 @@ description: >-
   触发词：找资源、搜资源、找磁力、搜种子、帮我存到夸克、整理网盘资源、资源入库、netdisk library。
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   repository: https://github.com/Sh-Fang/netdisk-library
 ---
 
@@ -17,6 +17,7 @@ metadata:
 
 ## 前置条件
 
+0. 首次安装直接运行 `npx --yes github:Sh-Fang/netdisk-library`，脚本会复制 skill、装依赖并引导安装夸克官方 skill。
 1. 夸克官方 skill `quarkclouddrive` 已安装并登录。定位 CLI：
 
    ```bash
@@ -24,7 +25,7 @@ metadata:
    ```
 
    返回 `ok: false` 时按官方流程安装，或让用户设置 `QUARK_SKILL_DIR`。后续命令里的 `<quark-cli>` 就是返回的 `cli`。
-2. 磁力搜索依赖 Node 包，首次使用执行 `cd scripts && npm install`。
+2. 磁力搜索依赖 Node 包，首次使用在 skill 根目录执行 `npm install`。
 3. Python 3.9+。
 
 ## 第 1 步：搜索候选
